@@ -52,8 +52,8 @@ yarn install
 **절대로 `.env.local` 파일을 Git에 커밋하지 마세요!** 보안을 위해 `.gitignore` 파일에 `.env.local`을 추가해야 합니다.
 
 ```
-NEXT_PUBLIC_SUPABASE_URL=https://gtfpupkcffbfslazzmvu.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_mmz70ipz4ZaJnfzpBIshyw_WFnGtVth
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
 ```
 
 ### 4. 개발 서버 실행
